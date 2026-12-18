@@ -1,0 +1,24 @@
+# Managed by Quadlet -> openjellykit.service (serviceuser ~/.config/containers/systemd/).
+# Source: prithvi ~/PhD_stuff/openjellykit (branch lab, deploy/). Update: deploy/update.sh.
+# Edit, then: systemctl --user daemon-reload && systemctl --user restart openjellykit
+[Unit]
+Description=Open Jellykit (:3106, static nginx)
+StartLimitIntervalSec=0
+
+[Container]
+Image=localhost/openjellykit:latest
+ContainerName=openjellykit
+Network=lab.network
+PublishPort=127.0.0.1:8086:8080
+ReadOnly=true
+Tmpfs=/var/cache/nginx
+Tmpfs=/var/run
+Tmpfs=/tmp
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target
