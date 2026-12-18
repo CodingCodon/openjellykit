@@ -236,7 +236,7 @@ export function checkPage(html, route, { exists = () => true } = {}) {
     if (!nodes.some((n) => typesOf(n).some((t) => ORGANIZATION_TYPES.has(t)))) {
       add('ORGANIZATION_JSONLD_MISSING', 'no Organization');
     }
-    if (countTables(html) === 0) add('GEO_SSR_TABLE', 'no server-rendered <table>');
+    // CLOCK Lab fork: the home page's category table moved to /how-it-works/ (LAN-only site, indexing off).
     const before = textBeforeH1(html);
     if (before.length > PRE_H1_MAX) add('GEO_H1_SNIPPET_CLUTTER', `${before.length} chars`);
     const og = metaContent(html, 'og:image');

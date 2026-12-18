@@ -2,7 +2,7 @@ import { categories } from '@/content/categories';
 import { siteConfig } from '@/site.config';
 import { CategoryNav } from './CategoryNav';
 import { OpenFileButton } from './FileEntry';
-import { GitHubMark, History, Moon, RotateCw, Search, Star, Sun, WifiOff } from './icons';
+import { History, Moon, RotateCw, Search, Star, Sun, WifiOff } from './icons';
 import { Link } from './Link';
 import { Logo } from './Logo';
 import { OfflineStatus } from './OfflineStatus';
@@ -59,22 +59,7 @@ export function SiteHeader() {
               <History aria-hidden="true" className="size-4" />
               <span className="max-md:sr-only">{s.recent}</span>
             </Link>
-            {siteConfig.repoUrl ? (
-              <a
-                href={siteConfig.repoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={s.starOnGitHub}
-                title={s.starTitle(siteConfig.name)}
-                className={REPO_LINK}
-              >
-                <GitHubMark className="size-4 shrink-0" />
-                <span className="max-md:hidden">
-                  {s.star}
-                  <span className="max-lg:hidden">{` ${s.onGitHub}`}</span>
-                </span>
-              </a>
-            ) : null}
+            {/* CLOCK Lab fork: no "Star on GitHub" button. */}
             <ThemeToggle
               sun={<Sun aria-hidden="true" />}
               moon={<Moon aria-hidden="true" />}
