@@ -106,6 +106,8 @@
     { "q": "extract audio from video", "top5": ["media/extract-audio-from-video"] },
     { "q": "video to gif", "top5": ["media/video-to-gif"] },
     { "q": "mov to gif", "top5": ["media/video-to-gif"] },
+    { "q": "gif to mp4", "top5": ["media/gif-to-video"] },
+    { "q": "gif to video", "top5": ["media/gif-to-video"] },
     { "q": "cut audio", "top5": ["media/audio-trimmer"] },
     { "q": "trim mp3", "top5": ["media/audio-trimmer"] },
     { "q": "record my screen", "top5": ["media/screen-recorder"] },

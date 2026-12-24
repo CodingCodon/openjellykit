@@ -254,6 +254,7 @@ export const categoryGroups: Readonly<Record<CategoryId, readonly CategoryGroup[
         'audio-to-opus',
         'extract-audio-from-video',
         'video-to-gif',
+        'gif-to-video',
         'video-frame-extractor',
         'gif-frame-extractor',
         'video-thumbnail-grid',

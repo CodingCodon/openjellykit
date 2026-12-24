@@ -20,6 +20,7 @@ export default defineTool({
     'animated gif',
   ],
   related: [
+    'media/gif-to-video',
     'media/gif-frame-extractor',
     'media/video-frame-extractor',
     'media/trim-video',
